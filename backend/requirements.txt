@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+langchain
+langchain-openai
+pymupdf
+beautifulsoup4
+playwright
+pydantic
+python-dotenv
+python-multipart
